@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="description" content="Matheus Kruger - Full Stack Developer & System Analyst Portfolio">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Matheus Kruger - Portfolio</title>
+        <link rel="stylesheet" href="assets/styles.css">
+        <link rel="icon" href="assets/trabalhar-removebg-preview.png">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <script src="https://kit.fontawesome.com/e3c3cfc3e9.js" crossorigin="anonymous"></script>   
+        <script defer src="script.js"></script>
+    </head>
+    <body>
+        <div class="container">
+            <!-- Animated Background -->
+            <div class="background-effects">
+                <div class="blob blob-1"></div>
+                <div class="blob blob-2"></div>
+                <div class="blob blob-3"></div>
+            </div>
+
+            <header>
+                <nav class="navbar">
+                    <div class="navbar-left">
+                        <ul class="navbar-links">
+                            <li><a href="https://github.com/G3er" class="git" target="_blank" title="GitHub"><i class="fab fa-github"></i></a></li>
+                            <li><a href="https://linkedin.com/in/matheuskruger1/" class="linked" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+                            <li><a href="https://instagram.com/matheushbk/" class="instagram" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a></li>
+                        </ul>
+                    </div>
+                    
+                    <nav class="menu">
+                        <ul class="links">
+                            <li><a href="#about" data-pt="Sobre" data-en="About">Sobre</a></li>
+                            <li><a href="#experience" data-pt="Experiência" data-en="Experience">Experiência</a></li>
+                            <li><a href="#skills" data-pt="Habilidades" data-en="Skills">Habilidades</a></li>
+                            <li><a href="#education" data-pt="Educação" data-en="Education">Educação</a></li>
+                            <li><a href="#achievements" data-pt="Prêmios" data-en="Awards">Prêmios</a></li>
+                            <li><a href="#contact" data-pt="Contato" data-en="Contact">Contato</a></li>
+                        </ul>
+                    </nav>
+
+                    <!-- Language Toggle -->
+                    <div class="language-toggle">
+                        <button class="lang-btn active" data-lang="pt">PT</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+
+                    <i class='bx bx-menu-alt-right' id="menu-icon"></i>
+                </nav>
+            </header>
+
+
+            <section id="banner" class="text intro">
+                <div class="inner">
+                    <div class="name-container">
+                        <div class="upper-line"></div>
+                        <h1 class="name">Matheus Kruger</h1>
+                        <div class="lower-line"></div>
+                        <p class="subtitle" data-pt="Analista de Sistemas & Operações" data-en="Systems & Operations Analyst">Analista de Sistemas & Operações</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> <span data-pt="Curitiba, PR - Brasil" data-en="Curitiba, PR - Brazil">Curitiba, PR - Brasil</span></p>
+                    </div>
+                    <a href="#about" class="button next">
+                        <span data-pt="Conhecer meu trabalho" data-en="See my work">Conhecer meu trabalho</span>
+                        <i class="fas fa-chevron-down fa-beat-fade fa-lg"></i>
+                    </a>
+                </div>
+            </section>
+
+            <main class="main-content">
+                <!-- ABOUT SECTION -->
+                <section id="about" class="section">
+                    <div class="section-content">
+                        <div class="about-grid" style="margin-bottom: 4rem;">
+                            <div class="about-image">
+                                <img src="assets/eu.jpg" alt="Matheus Kruger" class="profile-img"/>
+                            </div>
+                            <div class="about-text">
+                                <h2 class="section-title" data-pt="Sobre Mim" data-en="About Me">Sobre Mim</h2>
+                                <div class="content-pt">
+                                    <p>Olá! Sou o Matheus Kruger, Analista de Sistemas em formação pela UFPR, profissional com interesse e experiência em operações, análise de processos e suporte a negócios. Atualmente trabalho como Application Support IT Intern na Volvo Group, onde atuo diretamente com operações de concessionárias, análise de sistemas, gestão de processos e suporte técnico multilíngue na América Latina e do Norte.</p>
+                                    <p>Minha trajetória profissional é abrangente e contempla diversas áreas: comecei em vendas, contratos e administrativo, o que me proporcionou uma visão sólida dos desafios operacionais, financeiros e de negócios. Essa experiência me permitiu desenvolver senso crítico para análise de processos, identificação de oportunidades de otimização e tomada de decisão orientada a dados.</p>
+                                    <p>Tenho experiência em análise de sistemas complexos, otimização de processos (Lean), gestão de KPIs e indicadores operacionais, troubleshooting técnico e melhoria contínua, com foco e direção em automação de processos. Minha equipe foi vencedora da Volvo Analython 2026 (hackathon global), desenvolvendo uma solução de otimização operacional e melhoria de indicadores de negócio.</p>
+                                    <p>Tenho conhecimentos práticos em Power BI, Power Automate, Python, ITIL/ITSM, análise de dados e sistemas corporativos. Sou fluente em português, inglês (C2) e espanhol (C1). Busco oportunidades como Analista de Sistemas, Operações, Custos, Processos, ou Suporte Técnico em ambientes que valorizem análise de dados e melhoria operacional com foco em automação.</p>
+                                </div>
+                                <div class="content-en" style="display:none;">
+                                    <p>Hi! I'm Matheus Kruger, a Systems Analyst in training at UFPR, specializing in operations, process analysis and business support. Currently working as Application Support IT Intern at Volvo Group, where I work directly with dealership operations, cost analysis, process management and multilingual technical support in Latin America and North America.</p>
+                                    <p>My professional background is comprehensive and covers diverse areas: I started in sales, contracts and administrative roles, which gave me a solid understanding of operational, financial and business challenges. This experience has developed my critical thinking for process analysis, identifying optimization opportunities and data-driven decision making.</p>
+                                    <p>I specialize in analyzing complex systems, process optimization (Lean), KPI and operational metrics management, technical and administrative troubleshooting, continuous improvement with focus on automation. Winner of Volvo Analython 2026 (global hackathon), developing an operational optimization and business indicator analysis solution.</p>
+                                    <p>I have practical knowledge in Power BI, Python, Power Automate, ITIL/ITSM, data analysis and corporate systems. Fluent in Portuguese, English (C2) and Spanish (C1). Looking for opportunities as Systems Analyst, Operations Analyst, Cost Analyst, Process Analyst, or Technical Support in environments that value data analysis and operational improvement.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#experience" class="section-arrow">
+                            <i class="fas fa-chevron-down fa-beat-fade fa-lg"></i>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- EXPERIENCE SECTION -->
+                <section id="experience" class="section">
+                    <div class="section-content">
+                        <h2 class="section-title" data-pt="Experiência Profissional" data-en="Professional Experience">Experiência Profissional</h2>
+                        <div class="experience-timeline">
+                            <!-- Current Role -->
+                            <div class="experience-item current">
+                                <div class="experience-dot"></div>
+                                <div class="experience-content">
+                                    <div class="exp-header">
+                                        <h3 data-pt="Application Support IT Intern" data-en="Application Support IT Intern">Application Support IT Intern</h3>
+                                        <span class="exp-date">07/2025 - <span data-pt="Atual" data-en="Current">Atual</span></span>
+                                    </div>
+                                    <p class="exp-company">Volvo Group - Dealer Support Center Latin America (DSC LA)</p>
+                                    <ul class="exp-details">
+                                        <li data-pt="Suporte técnico e análise de sistemas corporativos complexos para concessionárias, parceiros e operações Volvo na América Latina" data-en="Technical support and analysis of complex corporate systems for dealerships, partners and Volvo operations in Latin America">Suporte técnico e análise de sistemas corporativos complexos para concessionárias, parceiros e operações Volvo na América Latina</li>
+                                        <li data-pt="Diagnóstico e resolução de incidentes com ITIL/ITSM via ServiceNow" data-en="Incident diagnosis and resolution with ITIL/ITSM via ServiceNow">Diagnóstico e resolução de incidentes com ITIL/ITSM via ServiceNow</li>
+                                        <li data-pt="Consulta e análise de dados em AS400/Mainframe" data-en="Consultation and data analysis in AS400/Mainframe">Consulta e análise de dados em AS400/Mainframe</li>
+                                        <li data-pt="Monitoramento de KPIs e dashboards PowerBI" data-en="KPI monitoring and PowerBI dashboards">Monitoramento de KPIs e dashboards PowerBI</li>
+                                        <li data-pt="Atendimento multilíngue (PT, EN, ES)" data-en="Multilingual support (PT, EN, ES)">Atendimento multilíngue (PT, EN, ES)</li>
+                                    </ul>
+                                    <div class="exp-tags">
+                                        <span class="tag">ServiceNow</span>
+                                        <span class="tag">ITIL</span>
+                                        <span class="tag">Power BI</span>
+                                        <span class="tag">AS400</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 2024 Role -->
+                            <div class="experience-item">
+                                <div class="experience-dot"></div>
+                                <div class="experience-content">
+                                    <div class="exp-header">
+                                        <h3 data-pt="AI Tester" data-en="AI Tester">AI Tester</h3>
+                                        <span class="exp-date">2024</span>
+                                    </div>
+                                    <p class="exp-company">Outlier AI</p>
+                                    <ul class="exp-details">
+                                        <li data-pt="Identificação, análise e documentação de inconsistências em modelos de IA" data-en="Identification, analysis and documentation of inconsistencies in AI models">Identificação, análise e documentação de inconsistências em modelos de IA</li>
+                                        <li data-pt="Monitoramento de performance e validação de respostas" data-en="Performance monitoring and response validation">Monitoramento de performance e validação de respostas</li>
+                                        <li data-pt="Desenvolvimento de documentação técnica" data-en="Development of technical documentation">Desenvolvimento de documentação técnica</li>
+                                    </ul>
+                                    <div class="exp-tags">
+                                        <span class="tag">AI/ML</span>
+                                        <span class="tag">Testing</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 2019 Role -->
+                            <div class="experience-item">
+                                <div class="experience-dot"></div>
+                                <div class="experience-content">
+                                    <div class="exp-header">
+                                        <h3 data-pt="Agente de Atendimento" data-en="Customer Service Agent">Agente de Atendimento</h3>
+                                        <span class="exp-date">2019</span>
+                                    </div>
+                                    <p class="exp-company">Alphasonic Clínica de Imagem</p>
+                                    <ul class="exp-details">
+                                        <li data-pt="Atendimento ao cliente e agendamentos telefônicos" data-en="Customer service and phone scheduling">Atendimento ao cliente e agendamentos telefônicos</li>
+                                        <li data-pt="Atividades administrativas e financeiras" data-en="Administrative and financial activities">Atividades administrativas e financeiras</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Teaching Role -->
+                            <div class="experience-item">
+                                <div class="experience-dot"></div>
+                                <div class="experience-content">
+                                    <div class="exp-header">
+                                        <h3 data-pt="Professor Autônomo de Inglês" data-en="English Teacher (Freelance)">Professor Autônomo de Inglês</h3>
+                                        <span class="exp-date">2017 - 2019</span>
+                                    </div>
+                                    <p class="exp-company">Autônomo</p>
+                                    <ul class="exp-details">
+                                        <li data-pt="Desenvolvimento de metodologia própria de ensino" data-en="Development of own teaching methodology">Desenvolvimento de metodologia própria de ensino</li>
+                                        <li data-pt="Planejamento de aulas adaptadas às necessidades dos alunos" data-en="Lesson planning adapted to student needs">Planejamento de aulas adaptadas às necessidades dos alunos</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Military Service -->
+                            <div class="experience-item">
+                                <div class="experience-dot"></div>
+                                <div class="experience-content">
+                                    <div class="exp-header">
+                                        <h3 data-pt="Soldado - 5ª Companhia de Polícia do Exército" data-en="Soldier - 5th Police Company">Soldado - 5ª Companhia de Polícia do Exército</h3>
+                                        <span class="exp-date">2015 - 2016</span>
+                                    </div>
+                                    <p class="exp-company">Exército Brasileiro</p>
+                                    <ul class="exp-details">
+                                        <li data-pt="Seção administrativa, Word e Excel, missões de segurança" data-en="Administrative section, Word and Excel, security missions">Seção administrativa, Word e Excel, missões de segurança</li>
+                                        <li data-pt="Certificado de Honra ao Mérito" data-en="Certificate of Merit">Certificado de Honra ao Mérito</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Administrative Experience -->
+                            <div class="experience-item">
+                                <div class="experience-dot"></div>
+                                <div class="experience-content">
+                                    <div class="exp-header">
+                                        <h3 data-pt="Estagiário Administrativo/Vendas" data-en="Administrative/Sales Intern">Estagiário Administrativo/Vendas</h3>
+                                        <span class="exp-date">2013 - 2014</span>
+                                    </div>
+                                    <p class="exp-company">Distribuidora Farmacêutica Nunesfarma</p>
+                                    <ul class="exp-details">
+                                        <li data-pt="Apoio a processos administrativos relacionados a pregões, compras e contratos" data-en="Support for administrative processes related to bids, purchases and contracts">Apoio a processos administrativos relacionados a pregões, compras e contratos</li>
+                                        <li data-pt="Controle, conferência e organização de materiais e documentações operacionais" data-en="Control, verification and organization of materials and operational documentation">Controle, conferência e organização de materiais e documentações operacionais</li>
+                                        <li data-pt="Suporte a rotinas administrativas e acompanhamento de processos internos" data-en="Support for administrative routines and monitoring of internal processes">Suporte a rotinas administrativas e acompanhamento de processos internos</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Accounting Internship -->
+                            <div class="experience-item">
+                                <div class="experience-dot"></div>
+                                <div class="experience-content">
+                                    <div class="exp-header">
+                                        <h3 data-pt="Estagiário Administrativo/Contábil" data-en="Administrative/Accounting Intern">Estagiário Administrativo/Contábil</h3>
+                                        <span class="exp-date">2014</span>
+                                    </div>
+                                    <p class="exp-company">Escritório Lira Contabilidade</p>
+                                    <ul class="exp-details">
+                                        <li data-pt="Apoio administrativo, organização documental e suporte às rotinas operacionais" data-en="Administrative support, document organization and operational routine support">Apoio administrativo, organização documental e suporte às rotinas operacionais</li>
+                                        <li data-pt="Controle e transporte de documentos financeiros e contábeis" data-en="Control and management of financial and accounting documents">Controle e transporte de documentos financeiros e contábeis</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#skills" class="section-arrow">
+                            <i class="fas fa-chevron-down fa-beat-fade fa-lg"></i>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- SKILLS SECTION -->
+                <section id="skills" class="section">
+                    <div class="section-content">
+                        <h2 class="section-title" data-pt="Habilidades & Tecnologias" data-en="Skills & Technologies">Habilidades & Tecnologias</h2>
+                        
+                        <div class="skills-grid">
+                            <!-- Backend -->
+                            <div class="skill-category">
+                                <div class="category-header">
+                                    <i class="fas fa-database"></i>
+                                    <h3 data-pt="Backend & Banco de Dados" data-en="Backend & Databases">Backend & Banco de Dados</h3>
+                                </div>
+                                <div class="skills-list">
+                                    <span class="skill-tag">Python</span>
+                                    <span class="skill-tag">SQL</span>
+                                    <span class="skill-tag">PostgreSQL</span>
+                                    <span class="skill-tag">Docker</span>
+                                    <span class="skill-tag">Git/GitHub</span>
+                                </div>
+                            </div>
+
+                            <!-- Frontend -->
+                            <div class="skill-category">
+                                <div class="category-header">
+                                    <i class="fas fa-code"></i>
+                                    <h3 data-pt="Frontend & Web" data-en="Frontend & Web">Frontend & Web</h3>
+                                </div>
+                                <div class="skills-list">
+                                    <span class="skill-tag">HTML5</span>
+                                    <span class="skill-tag">CSS3</span>
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">Responsive Design</span>
+                                </div>
+                            </div>
+
+                            <!-- Tools & Platforms -->
+                            <div class="skill-category">
+                                <div class="category-header">
+                                    <i class="fas fa-tools"></i>
+                                    <h3 data-pt="Ferramentas & Plataformas" data-en="Tools & Platforms">Ferramentas & Plataformas</h3>
+                                </div>
+                                <div class="skills-list">
+                                    <span class="skill-tag">ServiceNow</span>
+                                    <span class="skill-tag">Power BI</span>
+                                    <span class="skill-tag">Power Automate</span>
+                                    <span class="skill-tag">Microsoft Azure</span>
+                                    <span class="skill-tag">AS400/Mainframe</span>
+                                    <span class="skill-tag">Microsoft Office</span>
+                                </div>
+                            </div>
+
+                            <!-- Methodologies -->
+                            <div class="skill-category">
+                                <div class="category-header">
+                                    <i class="fas fa-sitemap"></i>
+                                    <h3 data-pt="Metodologias & Processos" data-en="Methodologies & Processes">Metodologias & Processos</h3>
+                                </div>
+                                <div class="skills-list">
+                                    <span class="skill-tag">ITIL</span>
+                                    <span class="skill-tag">ITSM</span>
+                                    <span class="skill-tag">Agile</span>
+                                    <span class="skill-tag">SCRUM</span>
+                                    <span class="skill-tag">Troubleshooting</span>
+                                    <span class="skill-tag">System Analysis</span>
+                                </div>
+                            </div>
+
+                            <!-- Business & Operations -->
+                            <div class="skill-category">
+                                <div class="category-header">
+                                    <i class="fas fa-business-time"></i>
+                                    <h3 data-pt="Operações & Negócios" data-en="Operations & Business">Operações & Negócios</h3>
+                                </div>
+                                <div class="skills-list">
+                                    <span class="skill-tag">KPI Analysis</span>
+                                    <span class="skill-tag">Process Improvement</span>
+                                    <span class="skill-tag">Lean Methodology</span>
+                                    <span class="skill-tag">Cost Analysis</span>
+                                    <span class="skill-tag">Business Analysis</span>
+                                    <span class="skill-tag">Operational Management</span>
+                                </div>
+                            </div>
+
+                            <!-- Administrative & Financial -->
+                            <div class="skill-category">
+                                <div class="category-header">
+                                    <i class="fas fa-file-invoice"></i>
+                                    <h3 data-pt="Administrativo & Financeiro" data-en="Administrative & Financial">Administrativo & Financeiro</h3>
+                                </div>
+                                <div class="skills-list">
+                                    <span class="skill-tag">Contracts & Bids</span>
+                                    <span class="skill-tag">Financial Management</span>
+                                    <span class="skill-tag">Incident Management</span>
+                                    <span class="skill-tag">SLA Management</span>
+                                    <span class="skill-tag">Customer Support</span>
+                                    <span class="skill-tag">Audit & Compliance</span>
+                                </div>
+                            </div>
+
+                            <!-- Languages -->
+                            <div class="skill-category">
+                                <div class="category-header">
+                                    <i class="fas fa-globe"></i>
+                                    <h3 data-pt="Idiomas" data-en="Languages">Idiomas</h3>
+                                </div>
+                                <div class="language-list">
+                                    <div class="language-item">
+                                        <span>Português</span>
+                                        <span class="level" data-pt="Nativo" data-en="Native">Nativo</span>
+                                    </div>
+                                    <div class="language-item">
+                                        <span>English</span>
+                                        <span class="level">C2</span>
+                                    </div>
+                                    <div class="language-item">
+                                        <span>Español</span>
+                                        <span class="level">C1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#education" class="section-arrow">
+                            <i class="fas fa-chevron-down fa-beat-fade fa-lg"></i>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- EDUCATION SECTION -->
+                <section id="education" class="section">
+                    <div class="section-content">
+                        <h2 class="section-title" data-pt="Educação" data-en="Education">Educação</h2>
+                        
+                        <div class="education-grid">
+                            <!-- Main Degree -->
+                            <div class="education-card featured">
+                                <div class="education-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="education-info">
+                                    <h3 data-pt="Análise e Desenvolvimento de Sistemas" data-en="Analysis and Systems Development">Análise e Desenvolvimento de Sistemas</h3>
+                                    <p class="edu-institution">Universidade Federal do Paraná (UFPR)</p>
+                                    <p class="edu-period">02/2024 - 12/2026 <span data-pt="(Cursando)" data-en="(In Progress)">(Cursando)</span></p>
+                                </div>
+                            </div>
+
+                            <!-- Certifications -->
+                            <div class="education-card">
+                                <div class="education-icon">
+                                    <i class="fas fa-certificate"></i>
+                                </div>
+                                <div class="education-info">
+                                    <h3 data-pt="Python for Everybody" data-en="Python for Everybody">Python for Everybody</h3>
+                                    <p class="edu-institution">University of Michigan</p>
+                                </div>
+                            </div>
+
+                            <div class="education-card">
+                                <div class="education-icon">
+                                    <i class="fas fa-certificate"></i>
+                                </div>
+                                <div class="education-info">
+                                    <h3 data-pt="The Odin Project" data-en="The Odin Project">The Odin Project</h3>
+                                    <p class="edu-institution" data-pt="Desenvolvimento Web Full Stack" data-en="Full Stack Web Development">Desenvolvimento Web Full Stack</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#achievements" class="section-arrow">
+                            <i class="fas fa-chevron-down fa-beat-fade fa-lg"></i>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- ACHIEVEMENTS SECTION -->
+                <section id="achievements" class="section">
+                    <div class="section-content">
+                        <h2 class="section-title" data-pt="Prêmios & Conquistas" data-en="Awards & Achievements">Prêmios & Conquistas</h2>
+                        
+                        <div class="achievements-grid">
+                            <div class="achievement-card highlight">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <h3 data-pt="Volvo Analython 2026 Winner" data-en="Volvo Analython 2026 Winner">Volvo Analython 2026 Winner</h3>
+                                <p class="achievement-subtitle" data-pt="Melhor Ideia Apresentada" data-en="Best Pitched Idea">Melhor Ideia Apresentada</p>
+                                <p data-pt="Equipe vencedora do hackathon global de analistas da Volvo, competindo com equipes internacionais. Solução voltada à otimização operacional e melhoria de indicadores de negócio." data-en="Winning team of Volvo's global analyst hackathon, competing with international teams. Solution focused on operational optimization and business indicator improvement.">Equipe vencedora do hackathon global de analistas da Volvo, competindo com equipes internacionais. Solução voltada à otimização operacional e melhoria de indicadores de negócio.</p>
+                            </div>
+
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-medal"></i>
+                                </div>
+                                <h3 data-pt="Certificado de Honra ao Mérito" data-en="Certificate of Merit">Certificado de Honra ao Mérito</h3>
+                                <p class="achievement-subtitle" data-pt="Exército Brasileiro" data-en="Brazilian Army">Exército Brasileiro</p>
+                                <p data-pt="Reconhecimento por desempenho e conduta exemplar durante o serviço militar obrigatório." data-en="Recognition for performance and exemplary conduct during mandatory military service.">Reconhecimento por desempenho e conduta exemplar durante o serviço militar obrigatório.</p>
+                            </div>
+                        </div>
+                        <a href="#contact" class="section-arrow">
+                            <i class="fas fa-chevron-down fa-beat-fade fa-lg"></i>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- CONTACT SECTION -->
+                <section id="contact" class="section">
+                    <div class="section-content">
+                        <h2 class="section-title" data-pt="Vamos Conectar" data-en="Let's Connect">Vamos Conectar</h2>
+                        
+                        <div class="contact-wrapper">
+                            <div class="contact-left">
+                                <div class="contact-info">
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <div>
+                                        <p class="contact-label" data-pt="Email" data-en="Email">Email</p>
+                                        <a href="mailto:matheuskruger123@gmail.com">matheuskruger123@gmail.com</a>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <i class="fas fa-phone"></i>
+                                    <div>
+                                        <p class="contact-label" data-pt="Telefone" data-en="Phone">Telefone</p>
+                                        <a href="tel:+5541996231098">+55 (41) 99623-1098</a>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div>
+                                        <p class="contact-label" data-pt="Localização" data-en="Location">Localização</p>
+                                        <p>Água Verde, Curitiba, PR - Brasil</p>
+                                    </div>
+                                </div>
+
+<div class="contact-item">
+    <i class="fas fa-file-pdf"></i>
+    <div>
+        <p class="contact-label"
+           data-pt="Currículo"
+           data-en="Resume">
+           Currículo
+        </p>
+
+          <!-- Visualizar -->
+          <a href="./MATHEUS_KRUGER_Curriculo.pdf"
+              target="_blank"
+              rel="noopener"
+              class="resume-placeholder"
+              data-pt="Visualizar Currículo"
+              data-en="View Resume">
+              Visualizar Currículo
+          </a>
+
+          <br>
+
+          <!-- Baixar -->
+          <a href="./MATHEUS_KRUGER_Curriculo.pdf"
+              download="MATHEUS_KRUGER_Curriculo.pdf"
+              class="resume-placeholder"
+              data-pt="Baixar PDF"
+              data-en="Download PDF">
+              Baixar PDF
+          </a>
+    </div>
+</div>
+
+                            <form class="contact-form" method="post" action="https://api.web3forms.com/submit">
+                                <input type="hidden" name="access_key" value="7822cb74-9902-4a24-af98-4b519fae7d9d">
+                                
+                                <div class="form-group">
+                                    <label for="name" data-pt="Nome" data-en="Name">Nome</label>
+                                    <input type="text" name="name" id="name" required />
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email" data-pt="Email" data-en="Email">Email</label>
+                                    <input type="email" name="email" id="email" required />
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message" data-pt="Mensagem" data-en="Message">Mensagem</label>
+                                    <textarea name="message" id="message" rows="6" required></textarea>
+                                </div>
+
+                                <div class="form-actions">
+                                    <button type="submit" class="btn-submit" data-pt="Enviar" data-en="Send">Enviar</button>
+                                    <button type="reset" class="btn-reset" data-pt="Limpar" data-en="Clear">Limpar</button>
+                                </div>
+                            </form>
+                                </div>
+                            </div>
+
+                            <div class="contact-right">
+                                <div class="game-container">
+                                                        <h3 class="game-title" data-pt="Flappy Bird" data-en="Flappy Bird">Flappy Bird</h3>
+                                    <canvas id="flappyCanvas" width="300" height="400"></canvas>
+                                    <div class="game-info">
+                                        <p class="game-score" data-pt="Pontuação:" data-en="Score:"><span data-pt="Pontuação:" data-en="Score:">Pontuação:</span> <span id="gameScore">0</span></p>
+                                        <p class="game-score" data-pt="Recorde:" data-en="Best:"><span data-pt="Recorde:" data-en="Best:">Recorde:</span> <span id="bestScore">0</span></p>
+                                        <p class="game-instruction" data-pt="Clique para começar / Pule" data-en="Click to start / Jump">Clique para começar / Pule</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <footer id="footer">
+                <div class="footer-content">
+                    <p>&copy; 2026 Matheus Kruger. <span data-pt="Todos os direitos reservados." data-en="All rights reserved.">Todos os direitos reservados.</span></p>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>
