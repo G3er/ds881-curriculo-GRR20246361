@@ -68,3 +68,175 @@ A entrega deve ser realizada através do formulário disponibilizado pelo profes
 ---
 
 > **Atenção:** Não esqueça de anexar no final deste README ou na documentação do projeto um print comprovando que a regra de **Branch Protection** da `main` foi configurada no GitHub.
+
+---
+
+## 6. Documentação da Implementação
+
+### Link em produção
+
+O link do currículo está abaixo:
+
+https://g3er.github.io/ds881-curriculo-GRR20246361/
+
+### Tecnologias utilizadas
+
+- HTML
+- CSS
+- JavaScript
+- Docker
+- Docker Compose
+- GitHub Actions
+- GitHub Pages
+
+### Execução local com Docker
+
+Para executar o projeto localmente:
+
+```bash
+docker compose up --build
+```
+
+Para acessar no navegador:
+
+```text
+http://localhost:8080
+```
+
+Encerrando execução do container:
+
+```bash
+Ctrl + C
+```
+
+O `docker-compose.yml` vai fazer o mapeamento do diretório local e jogar dentro do container usando bind mount. Assim, as alterações que forem feitas localmente vão ser refletidas no ambiente de execução.
+
+### Conteinerização
+
+O ambiente de desenvolvimento foi conteinerizado usando Docker.
+
+Arquivos criados:
+
+- `Dockerfile`
+- `docker-compose.yml`
+
+O `Dockerfile` utiliza a imagem `nginx:alpine` pois era a melhor escolha levando em consideração o projeto estático (HTML,CSS,JS Puro)
+
+O `docker-compose.yml` configura:
+
+- build da imagem local
+- execução do serviço `curriculo`
+- porta `8080` do host mapeada para a porta `80` do contêiner
+- bind mount do diretório do projeto para `/usr/share/nginx/html`
+
+### CI/CD
+
+O projeto vai fazer a utilização do GitHub Actions para automatizar a validação, geração de artefato e deploy conforme o requisito.
+
+O workflow está em:
+
+```text
+.github/workflows/main.yml
+```
+
+Etapas configuradas no pipeline:
+
+1. Validação dos arquivos obrigatórios do projeto
+2. Validação de sintaxe do HTML e CSS
+3. Geração do artefato estático na pasta `dist`
+4. Deploy automático no GitHub Pages após merge na branch `main`
+
+O deploy executado somente depois das alterações integradas na branch `main`.
+
+### Governança de código
+
+A branch `main` foi configurada como protegida.
+
+Regras aplicadas:
+
+- Push direto na `main` não é permitido
+- Alterações devem ser feitas em branches secundárias
+- Integração deve ocorrer por Pull Request
+- Pull Requests precisam passar pelo pipeline antes do merge
+- A branch precisa estar atualizada antes do merge
+- Force push e exclusão da branch `main` não são permitidos
+
+### Fluxo de trabalho utilizado
+
+O desenvolvimento foi organizado por issues, branches e Pull Requests.
+
+Issues criadas:
+
+- Issue #1: implementação inicial do currículo online
+- Issue #2: configuração do ambiente Docker
+- Issue #3: implementação do pipeline CI/CD
+- Issue #4: atualização da documentação
+
+Branches utilizadas:
+
+- `feat/portfolio`
+- `docker/ambiente-desenvolvimento`
+- `ci/pipelineValidacaoDeploy`
+- `docs/atualizarDocumentacao`
+
+Pull Requests utilizados:
+
+- PR #5: implementação inicial do currículo.
+- PR #6: configuração do ambiente Docker.
+- PR #7: implementação do pipeline CI/CD.
+- PR #8: atualização da documentação.
+
+### Evidências
+
+Registradas evidências:
+
+- Proteção da branch `main`.
+- Pull Requests utilizados para integração.
+- Pipeline CI/CD executado com sucesso.
+- Deploy publicado no GitHub Pages.
+
+#### Proteção da branch `main`
+
+![Proteção da branch main](docs/evidencias/ProtecaoBranch.png)
+
+#### Integração por Pull Request
+
+![Pull Request utilizado para integração](docs/evidencias/TratamentoComPR.png)
+
+#### Issue fechada automaticamente
+
+![Issue fechada automaticamente](docs/evidencias/IssueFechada.png)
+
+#### Pipeline CI/CD com sucesso
+
+![Pipeline CI/CD executado com sucesso](docs/evidencias/PipelineSucesso.png)
+
+### Estrutura principal do projeto
+
+```text
+.
+├── .github/
+│   └── workflows/
+│       └── main.yml
+├── assets/
+├── docs/
+│   └── evidencias/
+│       ├── IssueFechada.png
+│       ├── PipelineSucesso.png
+│       ├── ProtecaoBranch.png
+│       └── TratamentoComPR.png
+├── Dockerfile
+├── docker-compose.yml
+├── index.html
+├── script.js
+├── MATHEUS_KRUGER_Curriculo.pdf
+└── README.md
+
+### Histórico de commits
+
+As mensagens de commit seguem o padrão Conventional Commits:
+
+- `feat: adiciona o meu portfolio profissional`
+- `docker: configura ambiente de desenvolvimento`
+- `ci: implementa pipeline para validação e deploy`
+- `docs: atualiza documentação do projeto`
