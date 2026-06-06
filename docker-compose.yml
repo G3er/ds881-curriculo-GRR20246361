@@ -1,0 +1,8 @@
+services:
+  curriculo:
+    build: .
+    container_name: ds881-curriculo
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/usr/share/nginx/html
