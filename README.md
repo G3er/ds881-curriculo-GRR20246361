@@ -113,21 +113,22 @@ O `docker-compose.yml` vai fazer o mapeamento do diretório local e jogar dentro
 
 ### Conteinerização
 
-O ambiente de desenvolvimento foi conteinerizado usando Docker.
+O ambiente de desenvolvimento foi conteinerizado com Docker.
 
-Arquivos criados:
+Arquivos utilizados:
 
 - `Dockerfile`
 - `docker-compose.yml`
 
-O `Dockerfile` utiliza a imagem `nginx:alpine` pois era a melhor escolha levando em consideração o projeto estático (HTML,CSS,JS Puro)
+O `Dockerfile` usa a imagem `node:22-alpine` e instala o `live-server`, servidor responsável que vai executar o projeto localmente. O site pode ser aberto na porta `8080` e as mudanças feitas nos arquivos são atualizadas após save automaticamente.
 
 O `docker-compose.yml` configura:
 
-- build da imagem local
-- execução do serviço `curriculo`
-- porta `8080` do host mapeada para a porta `80` do contêiner
-- bind mount do diretório do projeto para `/usr/share/nginx/html`
+- build da imagem local;
+- execução do serviço `curriculo`;
+- porta `8080` do host mapeada para a porta `8080` do contêiner;
+- bind mount do diretório do projeto para `/app`;
+- servidor de desenvolvimento com recarregamento ao alterar arquivos locais.
 
 ### CI/CD
 
